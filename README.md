@@ -7,7 +7,7 @@ This repository contains R code for a deterministic simulation model evaluating 
 
 The code accompanies the paper:
 
-**Fielding H. et al. *****Modelling sterilisation strategies to maximise population impact and cost-efficiency in free-roaming dog populations.***** [Journal/preprint details to be added].**
+**Fielding H. et al. *****Modelling sterilisation strategies to maximise population impact and cost-efficiency in free-roaming dog populations.***** https://www.biorxiv.org/content/10.64898/2026.07.02.735983v1 **
 
 ## Overview
 
